@@ -171,18 +171,18 @@ No external frameworks required.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/wumpus-world-agent.git
+git clone https://github.com/kamran674/Wumpus-world-ai-agent
 ```
 
 2. Open the project:
 
 ```bash
-cd wumpus-world-agent
+cd Wumpus-world-ai-agent
 ```
 
 3. Run:
 
-* Open `wumpus_world-logic.html` in your browser
+* Open `index.html` in your browser
 
 ---
 
