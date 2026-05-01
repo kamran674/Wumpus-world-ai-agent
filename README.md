@@ -182,7 +182,7 @@ cd wumpus-world-agent
 
 3. Run:
 
-* Open `index.html` in your browser
+* Open `wumpus_world-logic.html` in your browser
 
 ---
 
